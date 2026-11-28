@@ -1,0 +1,28 @@
+{
+  "name": "blockchainiq-vercel-ai",
+  "version": "1.0.0",
+  "description": "Vercel AI SDK tools for Blockchain IQ's x402 pay-per-call crypto data API (USDC on Base, no account, no API key).",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "demo": "tsx examples/paid-call.ts",
+    "demo:dry": "tsx examples/paid-call.ts --dry"
+  },
+  "dependencies": {
+    "@x402/core": "2.26.0",
+    "@x402/evm": "2.26.0",
+    "@x402/fetch": "2.26.0",
+    "ai": "^7.0.0",
+    "viem": "^2.0.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}
